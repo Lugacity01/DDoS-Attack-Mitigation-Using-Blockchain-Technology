@@ -141,7 +141,7 @@ This project is licensed under the **MIT License** – see the full text in `LIC
 If you prefer a different license, replace the file and badge accordingly.
 
 ## Acknowledgements  
-* **Supervisor:** Prof. [Name] – guidance on blockchain concepts.  
+
 * **Libraries:** Bootstrap 4, jQuery 3, Chart.js, Owl Carousel.  
 * **Inspiration:** Various academic papers on blockchain‑based DDoS mitigation.
 
