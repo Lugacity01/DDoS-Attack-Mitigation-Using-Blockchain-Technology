@@ -21,13 +21,6 @@ Instead of relying solely on traditional firewalls, the system records request m
 - Simple consensus algorithm to flag abnormal request bursts  
 - Admin dashboard for manual block‑list management  
 
-## Demo
-A short video (or GIF) of the app in action can be placed here, e.g.:
-
-```
-[Demo GIF / Video – link or embed]
-```
-
 ## Installation  
 > **Prerequisites**  
 > - **Windows 10/11** (PowerShell 5+),  
@@ -144,16 +137,4 @@ If you prefer a different license, replace the file and badge accordingly.
 
 * **Libraries:** Bootstrap 4, jQuery 3, Chart.js, Owl Carousel.  
 * **Inspiration:** Various academic papers on blockchain‑based DDoS mitigation.
-
-## Citation  
-If you use this code in an academic work, please cite it as:
-
-```
-@misc{softchain2026,
-  author       = {Opeye, {Your Name}},
-  title        = {Prevention of Distributed Denial‑of‑Service Attack Using Blockchain Technology},
-  year         = {2026},
-  howpublished = {GitHub repository},
-  url          = {https://github.com/<your‑username>/softchain}
-}
 ```
