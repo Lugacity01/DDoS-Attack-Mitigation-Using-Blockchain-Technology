@@ -5,18 +5,6 @@
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue)](https://www.microsoft.com/windows)
 [![PHP](https://img.shields.io/badge/Language-PHP%207.4%2B-777bb4.svg)](https://www.php.net/)
 
-## Table of Contents
-- [Overview](#overview)  
-- [Features](#features)  
-- [Demo](#demo)  
-- [Installation](#installation)  
-- [Usage](#usage)  
-- [Project Structure](#project-structure)  
-- [Database Setup](#database-setup)  
-- [Contributing](#contributing)  
-- [License](#license)  
-- [Acknowledgements](#acknowledgements)  
-- [Citation](#citation)  
 
 ## Overview
 This project is a **proof‑of‑concept web portal** that showcases how **blockchain‑based consensus** can be used to mitigate Distributed Denial‑of‑Service (DDoS) attacks. 
